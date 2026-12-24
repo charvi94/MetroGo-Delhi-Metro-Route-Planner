@@ -129,11 +129,8 @@ The suite covers same-line routes, real transfers, transfer-cost optimization, i
 
 ## Attribution
 
-Original project and supplied author credit: **Suyash Vishnoi**.
+Original project and supplied author credit: **Charvi Anand**.
 
-- [Original repository](https://github.com/suyashvishnoi13/metro-go-project)
-- [GitHub profile](https://github.com/suyashvishnoi13)
-- [LinkedIn](https://www.linkedin.com/in/suyash-vishnoi-a98179343/)
-- [Portfolio](https://suyashvishnoi.netlify.app/)
+- [Original repository](https://github.com/charvi94/MetroGo-Delhi-Metro-Route-Planner)
 
 This revision improves dependency management, routing correctness, validation, documentation and testing while retaining the original dataset and UI design. No new license has been assigned; obtain permission from the rights holder before republishing if needed.
