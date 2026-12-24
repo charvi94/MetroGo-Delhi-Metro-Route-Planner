@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Route Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>📍 Route Result</h1>
+    <p class="subtitle">Shortest path calculated using Dijkstra’s Algorithm</p>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+    {% if path %}
+    <div class="route-box">
+        {% for station in path %}
+            {% set incoming = route_lines[loop.index0 - 1] if not loop.first else none %}
+            {% set outgoing = route_lines[loop.index0] if not loop.last else none %}
+            {% set color = line_colors.get(outgoing or incoming, '#ffffff') %}
+
+            <div class="station">
+                <span class="dot" style="background: {{ color }}"></span>
+
+                <div class="station-info">
+                    <span class="station-name" >
+                        {{ station }}
+                    </span>
+
+                    {% if incoming and outgoing and incoming != outgoing %}
+                        <span class="interchange">Change: {{ incoming }} → {{ outgoing }}</span>
+                    {% elif loop.first and outgoing %}
+                        <span class="interchange">{{ outgoing }} Line</span>
+                    {% endif %}
+                </div>
+            </div>
+
+            {% if not loop.last %}
+                <div class="route-line" style="background: {{ color }}"></div>
+            {% endif %}
+        {% endfor %}
+    </div>
+
+    <div class="summary">
+        <h3>🧭 Total Cost</h3>
+        <p>{{ distance }} units</p>
+        <p>{{ path|length - 1 }} stops · {{ interchanges }} interchange(s)</p>
+        <p class="subtitle">Cost is a routing score, not travel time or fare.</p>
+    </div>
+    {% endif %}
+
+    <a href="{{ url_for('index') }}" class="back-btn">🔁 Try Another Route</a>
+</div>
+
+</body>
+</html>

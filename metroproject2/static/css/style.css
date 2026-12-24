@@ -1,0 +1,220 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+.container {
+    width: 420px;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+.logo {
+    width: 90px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    text-align: left;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #00c6ff;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #00f2fe;
+}
+
+/* -------- Route Visualization -------- */
+.route-box {
+    margin: 25px 0;
+    text-align: left;
+}
+
+.station {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background: #00f2fe;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.line {
+    width: 2px;
+    height: 18px;
+    background: white;
+    margin-left: 4px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    color: #00f2fe;
+    text-decoration: none;
+}
+
+.error {
+    color: #ff7675;
+}
+.subtitle {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-bottom: 10px;
+}
+
+/* Metro line graphic */
+.metro-lines {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0 25px;
+}
+
+.line {
+    width: 40px;
+    height: 6px;
+    margin: 0 4px;
+    border-radius: 6px;
+}
+
+.red { background: #d32f2f; }
+.yellow { background: #ffd400; }
+.blue { background: #0052cc; }
+.green { background: #2e7d32; }
+.violet { background: #7b1fa2; }
+.pink { background: #ec407a; }
+
+/* Footer */
+footer {
+    margin-top: 25px;
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+/* Button hover improvement */
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.subtitle {
+    font-size: 13px;
+    opacity: 0.85;
+    margin-bottom: 15px;
+}
+
+/* Route visualization */
+.route-box {
+    margin: 25px 0;
+    text-align: left;
+}
+
+.station {
+    display: flex;
+    align-items: center;
+}
+
+.station-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.station-name {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.route-line {
+    width: 3px;
+    height: 20px;
+    margin-left: 5px;
+    border-radius: 3px;
+}
+
+/* Interchange badge */
+.interchange {
+    background: #ffffff;
+    color: #000;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Summary box */
+.summary {
+    background: rgba(255,255,255,0.15);
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* Back button */
+.back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    text-decoration: none;
+    color: #00f2fe;
+    font-weight: bold;
+}
+
+
+/* Keep the original card layout usable on smaller screens. */
+.container {
+    box-sizing: border-box;
+    width: min(480px, calc(100% - 32px));
+}
+.metro-line {
+    width: 40px;
+    height: 6px;
+    margin: 0 4px;
+    border-radius: 6px;
+}
+.station-info {
+    flex-wrap: wrap;
+}
+.dot {
+    flex-shrink: 0;
+}
